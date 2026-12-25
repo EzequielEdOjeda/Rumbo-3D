@@ -105,7 +105,23 @@ body.g3 .maplibregl-ctrl-bottom-right{display:block!important}
 @media(max-width:900px){footer{max-height:42vh}#offlineMenu{top:calc(166px + env(safe-area-inset-top,0px));bottom:auto}}
 @media(max-width:600px){header{right:10px;max-width:none}#hud{margin-left:128px}footer{max-height:38vh}#msg{bottom:calc(42vh + 18px)}}
 footer [hidden]{display:none!important}
-#setup{z-index:50!important}#msg{z-index:55;bottom:calc(var(--fh,200px) + 14px)!important}
+#setup{ z-index: 100000 !important; }
+body.setup-open #tools,
+body.setup-open #drawerBtn,
+body.setup-open #satBtn,
+body.setup-open #offlineFab,
+body.setup-open #loc,
+body.setup-open #lifeBtn,
+body.setup-open #lifePanel,
+body.setup-open #offlineMenu{
+  z-index: 1 !important;
+  pointer-events: none !important;
+}
+/* El splash debe tapar tools/drawer/botones mientras esté visible */
+#splash{
+  z-index: 2147483647 !important;
+}
+#msg{z-index:55;bottom:calc(var(--fh,200px) + 14px)!important}
 header{pointer-events:none;right:auto;width:min(540px,calc(100vw - 20px))}header>*{pointer-events:auto}#hud{width:max-content;margin-left:0!important}#hud span{white-space:nowrap}
 #tools{position:fixed;z-index:22;right:10px;top:calc(10px + env(safe-area-inset-top,0px));display:flex;gap:6px}
 #tools>*{position:static!important;height:44px!important;border-radius:12px!important}#tools>[hidden]{display:none!important}
