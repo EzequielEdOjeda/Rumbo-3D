@@ -1,5 +1,0 @@
-RUMBO 3D — PWA instalable
-
-Consulta README.md para instrucciones completas de publicación, instalación desde el navegador, funcionamiento sin conexión y actualizaciones.
-
-Importante: publicar todo el contenido por HTTPS o localhost. Abrir index.html mediante file:// no activa el service worker.
