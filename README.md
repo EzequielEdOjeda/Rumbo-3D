@@ -11,7 +11,7 @@ Sube todo el contenido de esta carpeta a un servidor **HTTPS**. No requiere comp
 | `sw.js` | Caché (cambia `VERSION` en cada publicación) |
 | `manifest.webmanifest`, `icons/` | Instalación PWA |
 
-## Android WebView (AppCreator24)
+## Android WebView
 - Activa en la app el permiso de ubicación y JavaScript.
 - Si el WebView no tiene voz propia, se usa audio en línea de Google Translate. Es un servicio no oficial: necesita internet y puede cambiar sin aviso.
 
